@@ -1,0 +1,10 @@
+## Interface: 16001
+## Title: 聖母攻略 RaidGuideTW
+## Notes: 團長開團攻略:地深獸穴/海加爾山之巔/奧妮克希亞/黑上,每王教學一鍵貼團隊頻道。/guide 或 /攻略 開啟。
+## Author: 聖母大叫堂
+## Version: 1.0.0
+## SavedVariables: RaidGuideTWDB
+## DefaultState: enabled
+
+Data.lua
+RaidGuideTW.lua
